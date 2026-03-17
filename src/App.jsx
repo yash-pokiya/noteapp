@@ -65,7 +65,7 @@ const App = () => {
             return (
               <div className="w-full flex items-end justify-center p-3 max-w-78 h-78 relative bg-white rounded-4xl shadow-2xl" key={id}>
                 <img
-                  src="../public/pin.png"
+                  src="https://res-console.cloudinary.com/dsncsvgfm/thumbnails/v1/image/upload/v1773741136/cG5naW1nLmNvbV8tX3Bpbl9QTkc3Nl9udHRjbG0=/drilldown"
                   className="h-15 w-20 absolute z-10 top-3 me-5"
                   alt="pin"
                 />
